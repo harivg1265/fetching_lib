@@ -1,3 +1,8 @@
+def checkCommitMessage(String keyword) {
+    echo "Checking if commit message contains: ${keyword}"
+    // Your Groovy/Shell logic here
+}
+
 def call(String status) {
     // Standardizes the log outputs for the whole company
     if (status.equalsIgnoreCase('SUCCESS')) {
